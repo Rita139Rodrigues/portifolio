@@ -1,0 +1,188 @@
+
+import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Iceberg&display=swap');
+*{
+margin: 0%;
+padding: 0%
+}
+
+  body {
+    background-color:rgb(44, 25, 3) ; 
+    color:rgb(26, 228, 228);
+    box-sizing: border-box #ddcdd3;
+
+
+  
+
+  .apresentacao{
+
+    display:flex;
+    align-items:center ;
+    justify-content:space-between;
+    padding:  10% 8%;
+    gap: 82px;
+  }
+
+  .apresentacao-conteudo{
+    width: 50%;
+    display:flex;
+    flex-direction: justify;
+    gap: 40px;
+
+  }
+
+  .cabecalho{
+
+    padding: 2% 0% 0% 5%;
+
+  }
+  .cabecalho-menu{
+
+    display: flex;
+    gap: 60px;
+
+  }
+
+  .menu-link{
+
+    font-family: "Bodoni Moda", elma-sans, iceberg  ;
+    font-size: 1.5 rem;
+    font-weight: 600;
+    color: #f1060a;
+    text-decoration:  none;
+
+
+  }
+
+  .apresentacao-titulo{
+    font-size: 3.25 rem;
+    font-family: "elma-sans", iceberg;
+    color: #de0fde;
+    text-align: center;
+    padding: %;
+
+  }
+  .apresentacao-titulo-hover{
+
+  color: rgb(243, 138, 26);
+  }
+
+
+  .apresentacao-paragrafo{
+
+    font-size:1.5 rem;
+    text-align:  justify;
+    font-family: "Bodini Moda", elma-sans, iceberg;
+    color:rgb(82, 175, 225)
+
+
+
+  }
+
+.apresentacao-links {
+    display: flex;
+    flex-direction: warp;
+    justify-content:space ;
+    align-items: justify;
+    gap: 32px;
+    color:#14ec31
+}
+
+.apresentacao-links-subtitulo{
+
+    font-family: "Bodini Moda ", elma-sans, iceberg;
+    font-weight: bold;
+    font-family: 1.5 rem;
+}
+
+
+
+
+/* Estilo para as imagens dentro dos links */
+.apresentacao-links2 img{
+    width: 40px;               /* Largura do quadrado */
+    height: 40px;              /* Altura do quadrado (igual à largura) */
+    object-fit: cover;         /* Recorta a imagem para preencher o quadrado sem distorcer */
+    border-radius: 4px;        /* Deixa os cantos levemente arredondados (opcional) */
+    border: 3px solid #f50b88;    /* Adiciona uma borda fina ao redor do quadrado (opcional) */
+}
+
+
+.apresentacao-links2:hover{
+ color:#e98a23
+}
+
+.span{
+
+    color:rgb(6, 76, 102);
+
+}
+.destaque{
+
+    color: rgb(31, 7, 124);
+}
+footer{
+    text-align: center;
+    background-color: #f000d4;
+    color:rgb(6, 76, 102);
+    font-family:"Botini Moda", elma-sans, iceberg ; 
+    font-weight:400 ;
+    font-size: 0.875 rem;
+    padding: 1px;
+
+
+
+}
+
+#imagem-principal{
+display:flex
+justify-content: flex-end;
+border-radius: 8%;
+border: 2px solid #cc14a1;
+border: top rigth radius 10px;
+border-top-left-radius: 10%;
+max-width:100%;
+heigth: auto;
+
+}
+
+.conteudo-texto {
+
+    color: white;
+    font-family: "Botini Moda", elma-sans, iceberg;
+    font-weight: 400;
+    font-size: 1.125rem;
+    text-align: justify;
+    padding: 0% 15%;
+}
+
+
+
+/*Media Query -  Deixar a paginade forma responsiva*/
+
+@media (min-width:344px) and (max-width: 1080px){
+
+
+body{
+
+  background-color: purple;
+}
+
+
+  .cabecalho {
+    padding:10px;
+
+  }
+
+  .cabecalho-menu{
+    justify-content: center;
+  }
+
+  .apresentacao{
+    flex-direction:  column-reverse;
+    padding: 5%;
+  }
+
+  .apresentacao-conteudo{
+    width: auto;
+  }
+}
